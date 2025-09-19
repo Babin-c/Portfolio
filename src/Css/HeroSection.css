@@ -1,0 +1,214 @@
+.bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-image: url('../Assets/Images/profile.JPG');
+    z-index: -1;
+    filter: brightness(0.3);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.profile-img img {
+    margin-top: -450px;
+    margin-left: 750px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 0px 70px 0px 70px;
+    border: 3px solid #ff9800;
+    box-shadow: 10px 10px 0px rgba(255, 255, 255, 0.6), 6px 6px 5px rgba(0, 0, 0, 0.3);
+}
+
+.yellow {
+    color: #ff9800;
+    font-style: italic;
+    font-weight: bold;
+}
+.left-section{
+    margin-top: 200px;
+}
+.left-section h2 {
+    text-decoration: none;
+}
+
+#element {
+    color: #ff9800;
+    font-size: 32px;
+    font-weight: 700;
+    font-style: italic;
+    height: 50px; 
+    display: flex;
+    align-items: center;
+}
+
+.social {
+    gap: 15px;
+    justify-content: center;
+    position: relative;
+    margin-left: 90%;
+    margin-top: -400px !important;
+}
+
+.social a {
+    text-decoration: none;
+    margin-top: 15px;
+    font-size: 22px;
+    height: 45px;
+    width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 2px solid #ff9800;
+    color: #ff9800;
+    transition: all 0.3s ease;
+    box-shadow: 1px 2px 0px rgba(255, 255, 255, 0.6), 10px 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.social a:hover {
+    background: transparent;
+    color: #ff9800;
+    transform: scale(1.2);
+    box-shadow: 1px 2px 0px rgba(255, 255, 255, 0.6), 10px 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.custom-btn {
+    width: 25%;
+    display: inline-block;
+    text-decoration: none;
+    border: 2px solid #ff9800;
+    padding: 12px 20px !important;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 700;
+    background: transparent;
+    color: white;
+    box-shadow: 4px 4px 0px rgba(255, 255, 255, 0.6), 6px 6px 5px rgba(0, 0, 0, 0.6);
+    transition: all 0.3s ease-in-out;
+}
+
+.custom-btn:hover {
+    transform: translateY(-10px);
+    box-shadow: 6px 6px 0px rgba(255, 255, 255, 0.6), 10px 10px 10px rgba(0, 0, 0, 0.8);
+    border-color: white;
+    color: white;
+    background-color: #ff9800;
+}
+
+.hr {
+    border: none;
+    height: 2px;
+    background-color: white;
+    margin-top: 70px;
+    margin-bottom: 50px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+
+/* ---------------- RESPONSIVE FIXES ---------------- */
+
+@media (max-width: 992px) {
+    .profile-img-wrapper {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .profile-img img {
+        margin-top: 20px;
+        max-width: 320px;
+        margin-left: auto;
+    }
+
+    .social {
+        justify-content: center;
+    }
+
+    .custom-btn {
+        width: 60%;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .profile-img img {
+        max-width: 280px;
+        /* margin-left: 160px;
+        margin-top: 30px; */
+    }
+    .social{
+        margin-top: -300px !important;
+        /* margin-left: 500px !important; */
+    }
+
+    #element {
+        font-size: 28px;
+        justify-content: center;
+    }
+
+    .custom-btn {
+        font-size: 18px;
+        padding: 10px 16px !important;
+    }
+    /* .left-section{
+       margin-left: 200px; 
+       justify-content: center;
+       text-align: center;
+
+    } */
+}
+
+@media (max-width: 576px) {
+    .profile-img img {
+        max-width: 250px;
+    }
+
+    h1, h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .custom-btn {
+        width: 80%;
+        font-size: 16px;
+    }
+
+    #element {
+        font-size: 24px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1140px;
+    }
+
+    .profile-img img {
+        max-width: 420px;
+    }
+
+    #element {
+        font-size: 36px;
+    }
+
+    .custom-btn {
+        font-size: 22px;
+        width: 27%;
+    }
+}
+
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+
+    .profile-img img {
+        max-width: 360px;
+    }
+
+    #element {
+        font-size: 30px;
+    }
+}

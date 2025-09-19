@@ -1,0 +1,113 @@
+.footer-bg {
+    background-color: transparent;
+    padding-top: 40px;
+}
+
+.footer-heading {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+    color: #ff9800;
+}
+
+.footer-text {
+    color: #ccc;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+.footer-link {
+    display: inline-block;
+    color: #ccc;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.footer-link::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 2px;
+    background-color: #ffc107;
+    transition: width 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #ffc107;
+}
+
+.footer-link:hover::after {
+    width: 100%;
+}
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-link {
+    font-size: 22px;
+    color: #ccc;
+    transition: color 0.3s ease, transform 0.3s ease;
+    position: relative;
+}
+
+.social-link::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 2px;
+    background-color: #ffc107;
+    transition: width 0.3s ease;
+}
+
+.social-link:hover {
+    color: #ffc107;
+    transform: translateY(-3px);
+}
+
+.social-link:hover::after {
+    width: 100%;
+}
+
+.footer-bottom {
+    background: #162447;
+    color: #ccc;
+    padding: 15px 0;
+}
+.progress-wrap {
+    position: fixed;
+    bottom: 30px;
+    right: 40px;
+    height: 50px;
+    width: 50px;
+    z-index: 100;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .progress-wrap.active-progress {
+    display: flex;
+  }
+  
+  .progress-circle path {
+    stroke: white;
+    stroke-linecap: round;
+    stroke-width: 3;
+    fill: none;
+    transition: stroke-dashoffset 0.3s linear;
+  }
+  
+  .progress-wrap i {
+    position: absolute;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+  }
+  
